@@ -1,0 +1,6 @@
+{
+  "name": "MATT STUDIO",
+  "description": "Every tattoo has a story. Let’s start with yours. Tattoo inquiry page for MATT STUDIO in Jeddah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
