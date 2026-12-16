@@ -13,7 +13,7 @@ export function BrandIntroduction({ t }: BrandIntroductionProps) {
           aria-label="MATT STUDIO emblem"
         >
           <img
-            src="/assets/aistudio/image_a3872ed0.png"
+            src={`${import.meta.env.BASE_URL}assets/aistudio/image_a3872ed0.png`}
             alt="MATT STUDIO official emblem"
             referrerPolicy="no-referrer"
             className="absolute max-w-none w-[165%] h-auto left-1/2 top-1/2 -translate-x-[49.38%] -translate-y-[57.91%] brightness-[1.03] contrast-[1.03] select-none pointer-events-none"
